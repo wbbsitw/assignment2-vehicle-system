@@ -1,3 +1,4 @@
+// Class representing a car, which is a specific type of vehicle with additional attributes.
 public class Car extends Vehicle {
     private int doors;
     private String fuelType;
