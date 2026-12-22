@@ -1,3 +1,4 @@
+// Driver class representing a driver with name and license number.
 public class Driver {
     private String name;
     private String licenseNumber;

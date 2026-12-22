@@ -1,3 +1,4 @@
+// Class representing a truck, extending the Vehicle class with additional attributes for capacity and number of axles.
 public class Truck extends Vehicle {
     private double capacity;
     private int numAxles;

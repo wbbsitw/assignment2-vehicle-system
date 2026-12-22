@@ -12,7 +12,7 @@ public class Main {
         truck.assignDriver(driver1);
 
         Vehicle[] vehicles = {car, motorcycle, truck};
-
+// Loop through each vehicle, start the engine, display information, display driver info, and stop the engine.
         for(Vehicle v : vehicles){
             v.startEngine();
             v.displayInfo();

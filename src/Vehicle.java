@@ -1,3 +1,4 @@
+//Abstract class representing a vehicle with basic attributes and methods.
 public abstract class Vehicle{
     private String brand;
     private int year;
@@ -7,6 +8,7 @@ public abstract class Vehicle{
         this.driver = driver;
     }
 
+// Method to display driver information if a driver is assigned.
     public void displayDriver(){
         if (driver == null){
             System.out.println("No driver assigned.");

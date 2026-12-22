@@ -1,3 +1,4 @@
+// Motorcycle class that extends the Vehicle class and adds a specific attribute for motorcycles.
 public class Motorcycle extends Vehicle {
     private boolean hasSidecar;
 
